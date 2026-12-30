@@ -1219,7 +1219,7 @@ $ => d f (x_0) = f'(x_0) dot d x $
     $x'(y) = 1/(3 y^(2/3)) quad x'(0) = oo$
 
 
-    #image("assets/11.png", width: 40%)
+    #image("assets/ma/11.png", width: 40%)
 ]
 
 #example[
@@ -1253,7 +1253,7 @@ $cases(x = phi(t), y = psi(t))$, $t$ --- параметр
 
     $cases(x = a(t - sin t), y = a(1 - cos t))$
 
-    #image("assets/12.png", width: 40%)
+    #image("assets/ma/12.png", width: 40%)
 
     $y' = frac(psi'(t), phi'(t)) = frac(a dot sin t, a (1 - cos t))$
 
@@ -1269,7 +1269,7 @@ $cases(x = phi(t), y = psi(t))$, $t$ --- параметр
 = Дифференцирование функций, заданных в полярных координатых
 #lecture("20.11.2026")
 
-#image("assets/13.png", width: 40%)
+#image("assets/ma/13.png", width: 40%)
 
 Уравнение функции в полярных координатах: $rho = rho(phi)$
 
@@ -1299,7 +1299,7 @@ $cases(x = phi(t), y = psi(t))$, $t$ --- параметр
 #example[
     $rho = e^phi quad phi_0 = pi/4$
 
-    #image("assets/14.png", width: 40%)
+    #image("assets/ma/14.png", width: 40%)
 
     $rho' (phi) = e^phi quad y'(x) = frac(e^phi sin phi + e^phi cos phi, e^phi cos phi - e^phi sin phi) = frac(sin phi + cos phi, cos phi - sin phi)$
 
@@ -1326,7 +1326,7 @@ $cases(x = phi(t), y = psi(t))$, $t$ --- параметр
 ]
 
 #proof[
-    #image("assets/15.png", width: 40%)
+    #image("assets/ma/15.png", width: 40%)
 
     Пусть $x_0$ --- точка локального максимума $f(x)$.
 
@@ -1346,7 +1346,7 @@ $cases(x = phi(t), y = psi(t))$, $t$ --- параметр
 
     $=> exists c in (a,b): f'(c) = 0$
 
-    #image("assets/16.png", width: 40%)
+    #image("assets/ma/16.png", width: 40%)
 ]
 
 #proof[
@@ -1376,7 +1376,7 @@ $cases(x = phi(t), y = psi(t))$, $t$ --- параметр
 
     или $f(b) - f(a) = f'(c) (b-a)$
     
-    #image("assets/17.png", width: 40%)
+    #image("assets/ma/17.png", width: 40%)
 ]
 
 #proof[
@@ -1400,7 +1400,7 @@ $cases(x = phi(t), y = psi(t))$, $t$ --- параметр
 
     $=> exists c in (a,b): frac(f(b) - f(a), g(b) - g(a)) = frac(f'(c), g'(c))$
 
-    #image("assets/18.png", width: 40%)
+    #image("assets/ma/18.png", width: 40%)
 ]
 
 #exercise[
@@ -1818,7 +1818,7 @@ $f(x) - f(x_0) = frac(d f(x_0), 1!) + frac(d^2 f(x_0), 2!) + ... + frac(d^n f(x_
 ]
 
 == Геометрическое определение выпуклости
-#image("assets/19.png", width: 40%)
+#image("assets/ma/19.png", width: 40%)
 
 #definition[
     Функция $f(x)$ называется выпуклой вниз на интервале $X$, если $forall x_1, x_2 in X$ и $forall lambda in [0;1]$ выполняется:
@@ -1846,7 +1846,7 @@ $f(x) - f(x_0) = frac(d f(x_0), 1!) + frac(d^2 f(x_0), 2!) + ... + frac(d^n f(x_
 ]
 
 == Лемма о трёх хордах
-#image("assets/20.png", width: 40%)
+#image("assets/ma/20.png", width: 40%)
 
 
 #lemma[
@@ -1921,7 +1921,7 @@ $f(x) - f(x_0) = frac(d f(x_0), 1!) + frac(d^2 f(x_0), 2!) + ... + frac(d^n f(x_
 ]
 
 == Геометрический критерий выпуклости
-#image("assets/21.png", width: 40%)
+#image("assets/ma/21.png", width: 40%)
 
 #theorem[
     $f$ дифференцируема на интервале $X => f$ выпукла вниз на $X <=>$
@@ -2021,7 +2021,7 @@ $y = f(x)$ или $y = f(x_1, x_2, ...,x_n)$
 #definition[
     Открытым $n$-мерным шаром (или $epsilon$-окрестностью точки $x_0 in RR^n$) называют:
     $ B_epsilon (x_0) = U_epsilon (x_0) = {x in RR^n | rho(x, x_0) < epsilon} $
-    #image("assets/22.png", width: 40%)
+    #image("assets/ma/22.png", width: 40%)
 ]
 
 #definition[
@@ -2039,7 +2039,7 @@ $y = f(x)$ или $y = f(x_1, x_2, ...,x_n)$
     $ circle(U)_epsilon (x_0) inter D != nothing $
 ]
 
-#image("assets/23.png", width: 40%)
+#image("assets/ma/23.png", width: 40%)
 
 #definition[
     $x_0$ называют граничной множества $D$, если $forall circle(U) (x_0)$:
@@ -2050,7 +2050,7 @@ $y = f(x)$ или $y = f(x_1, x_2, ...,x_n)$
     $ partial D $
 ]
 
-#image("assets/24.png", width: 40%)
+#image("assets/ma/24.png", width: 40%)
 
 #definition[
     Норма $x in RR^n$
@@ -2151,7 +2151,7 @@ $x_0$ --- предельная точка $E quad x_0 = (x_01, x_02, ..., x_(0 n
 
     $lim_(y->0) (lim_(y!= 0, x->0) frac(x y, x^2 + y^2)) = lim_(y->0) 0 = 0$
 
-    #image("assets/25.png", width: 40%)
+    #image("assets/ma/25.png", width: 40%)
 
     $lim_(x->0, y = k x -> 0) frac(x y, x^2 + x^2) = lim_(x->0) frac(k x^2, x^2 + k^2 x^2) = lim_(x->0) frac(k, 1 + k^2)$
 
@@ -2166,7 +2166,7 @@ $x_0$ --- предельная точка $E quad x_0 = (x_01, x_02, ..., x_(0 n
 
     $lim_(x->0, y = k x -> 0) frac(x^2 y, x^4 + y^2) = lim_(x->0) frac(k x^3, x^4 + k^2 x^2) = lim_(x->0) frac(k x, x^2 + k^2) = 0$
 
-    #image("assets/26.png", width: 40%)
+    #image("assets/ma/26.png", width: 40%)
 
     $y = x^2  => lim_(x->0, y = x^2 -> 0) frac(x^2 y, x^4 + y^2) = lim_(x->0) frac(x^4, x^4 + x^4) = 1/2$
 ]
@@ -2249,19 +2249,19 @@ $x_0$ --- предельная точка $E quad x_0 = (x_01, x_02, ..., x_(0 n
 
     Связно:
 
-    #image("assets/27.png", width: 40%)
+    #image("assets/ma/27.png", width: 40%)
 
     Не связно:
 
-    #image("assets/28.png", width: 40%)
+    #image("assets/ma/28.png", width: 40%)
 ]
 
 #example[
     $f(x,y) = x^2 - y^2 quad E = {(x,y) | 1 <= x^2 + y^2 <= 4} quad E$ --- компактное
 
-    #image("assets/29.png", width: 40%)
+    #image("assets/ma/29.png", width: 40%)
 
-    #image("assets/30.png", width: 40%)
+    #image("assets/ma/30.png", width: 40%)
 ]
 
 #note[
@@ -2309,7 +2309,7 @@ $f(x_0 + Delta x) - f(x_0) = A dot Delta x + o(Delta x)$
 
 Пусть $Delta x = (Delta x_1, Delta x_2, ..., Delta x_n)$
 
-#image("assets/31.png", width: 40%)
+#image("assets/ma/31.png", width: 40%)
 
 #definition[
     $f: E -> RR quad x_0 in E$ называется дифференцируемой в точке $x_0$, если:
@@ -2533,8 +2533,8 @@ $nabla f(x_0) != Theta =>$
 
   Линии уровня: $f(x,y) = c$
 
-  #image("assets/32.png", width: 40%)
-  #image("assets/33.png", width: 40%)
+  #image("assets/ma/32.png", width: 40%)
+  #image("assets/ma/33.png", width: 40%)
 
   $c = 1 quad x^2 + 4 y^2 = 2 quad x^2/2 + y^2/(1/2) = 1$
 
@@ -2548,7 +2548,7 @@ $nabla f(x_0) != Theta =>$
 
   $y = sqrt(2 - x^2/4)$
 
-  #image("assets/34.png", width: 40%)
+  #image("assets/ma/34.png", width: 40%)
 
   $(*)$ $2 x + 8 dot y dot y' = 0 => y' = - frac(2 x, 8 y) = - frac(x, 4 y) => y'(2,1) = -1/2 =>$ касат. $y - 1 = -1/2 (x-2)$
 
@@ -2649,7 +2649,7 @@ $nabla f(x_0) != Theta =>$
 
   $M_1 (0;0) quad f(0;0) = 0$
 
-  #image("assets/35.png", width: 40%)
+  #image("assets/ma/35.png", width: 40%)
 
   $f(x,x) = 2 x^3 - 3 x^2 = x^2 (2x-3) <0$ при $abs(x) < 1$
 

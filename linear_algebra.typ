@@ -1499,13 +1499,13 @@ $A in M_(m,n)$
 #remark[
     Всем элементарным преобразованиям соответствуют матрицы преобразований.
     1. $P_(i_j)$ (перестановка двух строк)
-    #image("assets/1.png", width: 40%)
+    #image("assets/la/1.png", width: 40%)
     $limits(P_(i j))_(m times m) dot limits(A)_(m times n) = $
-    #image("assets/2.png", width: 40%)
+    #image("assets/la/2.png", width: 40%)
     2. 
-    #image("assets/3II.png", width: 40%)
+    #image("assets/la/3II.png", width: 40%)
     3. 
-    #image("assets/3III.png", width: 40%)
+    #image("assets/la/3III.png", width: 40%)
 ]
 
 == Ступенчатый вид матрицы
@@ -1537,7 +1537,7 @@ $A in M_(m,n)$
     Пусть $A in M_(m,n)$
     Пусть $A$ --- ненулевая ($A != OO$). Пусть первый ненулевой столбец имеет номер $j$.
 
-    #image("assets/4.png", width: 30%)
+    #image("assets/la/4.png", width: 30%)
 
     $A^1, A^2, ..., A^n$ --- столбец $A$.
 
@@ -1547,7 +1547,7 @@ $A in M_(m,n)$
 
     $A_i |-> A_i - a_(i j)/a_(i 1) A_1$
 
-    #image("assets/5.png", width: 40%)
+    #image("assets/la/5.png", width: 40%)
 
     Переходим к подматрице (без первых $j$ столбцов и без первой строки).
 
@@ -1770,7 +1770,7 @@ $X = (X^1, X^2, ..., X^n) quad E_n = (e^1, e^2, ..., e^n)$
 Если $det A != 0 => exists !$ решение СЛУ $A dot X^j = e^j$: по формуле Крамера:
 
 $x_(i j) = Delta_(i j)/Delta$, где $Delta_(i j) = $
-#image("assets/6.png", width: 40%)
+#image("assets/la/6.png", width: 40%)
 $ = A_(j i) - "алг. доп. эл-та" a_(j i)$
 
 $x_(i j) = A_(j i) => A^(-1) = 1/det dot A_(j i)$
@@ -1938,7 +1938,7 @@ $"rg"A = "rg"tilde(A) = k$
 
 Пусть первые $k$ столбцов содержат ведущие единицы.
 
-#image("assets/7.png", width: 40%)
+#image("assets/la/7.png", width: 40%)
 
 Назовём переменные, соответствующие ведущим столбцам, базисными ($k$ штук), а остальные --- свободными  ($n-k$ штук).
 
@@ -1999,7 +1999,7 @@ $limits(A)_(m times n) limits(x)_(n times 1) = limits(Theta)_(m times 1)$ --- О
 #proof[
     Приведём ОСЛУ к улучшенному ступенчатому виду.
 
-    #image("assets/8.png", width: 40%)
+    #image("assets/la/8.png", width: 40%)
 
     $<=>cases(x_1 = -(alpha_(1 k + 1) x_(x+1) + ... + alpha_(1n)x_n), x_2 = -(alpha_(2 k + 1)x_(k+1) + ... + alpha_(2n) x_n), ..., x_k = -(alpha_(k k + 1)x_(k+1) + ... + alpha_(k n) x_n))$ --- общее решение
 
@@ -2076,7 +2076,7 @@ $ x = x_0 + c_1 x^((1)) + ... + c_(n-k) x^((n-k)) $
 == Линейные операции над векторами
 1) Сложение --- по правилу треугольника или параллелограмма
 
-#image("assets/9.png", width: 20%)
+#image("assets/la/9.png", width: 20%)
 
 2) Умножение на скаляр $alpha in RR: alpha dot arrow(a) : $
 
@@ -2103,7 +2103,7 @@ $ x = x_0 + c_1 x^((1)) + ... + c_(n-k) x^((n-k)) $
 #proof[
     Проверим ассоциативность сложения: $(arrow(a) + arrow(b)) + arrow(c) = arrow(a) + (arrow(b) + arrow(c))$
     
-    #image("assets/10.png", width: 40%)
+    #image("assets/la/10.png", width: 40%)
 ]
 
 == Коллинеарность, компланарность и линейная зависимость
@@ -2125,7 +2125,7 @@ $ x = x_0 + c_1 x^((1)) + ... + c_(n-k) x^((n-k)) $
 #proof[
     Доказать: $arrow(a), arrow(b), arrow(c)$ компланарны $<=> arrow(a), arrow(b), arrow(c)$ --- л.з.
 
-    #image("assets/11.png", width: 40%)
+    #image("assets/la/11.png", width: 40%)
 
     $arrow(c) = arrow(a)' + arrow(b)' = alpha arrow(a) + beta arrow(b) quad$ ($exists alpha$ и $beta$)
 ]
@@ -2160,12 +2160,12 @@ $ x = x_0 + c_1 x^((1)) + ... + c_(n-k) x^((n-k)) $
 #definition[
     Упорядоченная тройка векторов называется правой, если с "верхушки" третьего вектора кратчайший поворот от первого ко второму виден как поворот против часовой стрелки.
 
-    #image("assets/12.png", width: 40%)
+    #image("assets/la/12.png", width: 40%)
 ]
 
 #definition[
     Стандартный базис $V_3$ --- это ОНБ $arrow(i), arrow(j), arrow(k)$ --- правая тройка.
-    #image("assets/13.png", width: 40%)
+    #image("assets/la/13.png", width: 40%)
 ]
 
 == Аффинная система координат. Связь между векторным и точечным пространствами
@@ -2174,7 +2174,7 @@ $ x = x_0 + c_1 x^((1)) + ... + c_(n-k) x^((n-k)) $
 
 Установим биекцию между точками геометрического точечного пространства и их радиус-векторами.
 
-#image("assets/14.png", width: 20%)
+#image("assets/la/14.png", width: 20%)
 
 #definition[
     Аффинной системой координат в пространстве называется совокупность точки $O$ --- начала координат --- и базиса $V_3$ ($arrow(e_1), arrow(e_2), arrow(e_3)$).
@@ -2195,7 +2195,7 @@ $ x = x_0 + c_1 x^((1)) + ... + c_(n-k) x^((n-k)) $
 ]
 
 #proof[
-    #image("assets/15.png", width: 40%)
+    #image("assets/la/15.png", width: 40%)
 
     $arrow(A B) = arrow(O B) - arrow(O A)$
 ]
@@ -2203,12 +2203,12 @@ $ x = x_0 + c_1 x^((1)) + ... + c_(n-k) x^((n-k)) $
 == Деление отрезка в данном отношении
 
 #definition[
-    #image("assets/16.png", width: 40%)
+    #image("assets/la/16.png", width: 40%)
 
     Точка $M$, лежащая на прямой $(A B)$, делит отрезок $A B$ в отношении $lambda in RR$, если выполнено: $frac(abs(A M), abs(M B)) = abs(lambda)$, точнее $arrow(A M) = lambda dot arrow(M B)$.
 ]
 
-#image("assets/17.png", width: 40%)
+#image("assets/la/17.png", width: 40%)
 
 $arrow(A M) = arrow(O M) - arrow(O A) wide arrow(M B) = arrow(O B) - arrow(O M)$
 
@@ -2232,14 +2232,14 @@ $ x = frac(a_1 + lambda b_1, 1 + lambda) wide y = frac(a_2 + lambda b_2, 1 + lam
     Скалярным произведением векторов $arrow(a)$ и $arrow(b) in V_3$ называется вещественное число, равное:
     $ (arrow(a), arrow(b)) = arrow(a) dot arrow(b) = abs(arrow(a)) dot abs(arrow(b)) dot cos angle(arrow(a), arrow(b)) $
 
-    #image("assets/18.png", width: 40%)
+    #image("assets/la/18.png", width: 40%)
 ]
 
 #definition[
     Проекция вектора $arrow(a)$ на направление вектора $arrow(b)$ --- это число, равное:
     $ "Pr"_arrow(b) (arrow(a)) = abs(arrow(a)) dot cos angle(arrow(a), arrow(b)) $
 
-    #image("assets/19.png", width: 40%)
+    #image("assets/la/19.png", width: 40%)
 ]
 
 #remark[
@@ -2262,7 +2262,7 @@ $ forall arrow(a), arrow(b), arrow(c) in V_3: $
     $ (arrow(a) + arrow(b), arrow(c)) = (arrow(a), arrow(c)) + (arrow(b), arrow(c)) $
 ]
 #proof[
-    #image("assets/20.png", width: 40%)
+    #image("assets/la/20.png", width: 40%)
 
     Свойство проекций:
 
@@ -2273,7 +2273,7 @@ $ forall arrow(a), arrow(b), arrow(c) in V_3: $
     $(arrow(a) + arrow(b), arrow(e)) = "Pr"_arrow(c) (arrow(a) + arrow(b)) dot abs(arrow(c)) = ("Pr"_arrow(c) (arrow(a)) + "Pr"_arrow(c) (arrow(b))) dot abs(arrow(c)) = "Pr"_arrow(c) (arrow(a)) dot abs(arrow(c)) + "Pr"_arrow(c) (arrow(b)) dot abs(arrow(c)) = (arrow(a), arrow(c)) + (arrow(b), arrow(c))$
 
 
-    #image("assets/21.png", width: 40%)
+    #image("assets/la/21.png", width: 40%)
 ]
 
 #property([Положительная определённость])[
@@ -2321,7 +2321,7 @@ $ forall arrow(a), arrow(b), arrow(c) in V_3: $
     + $arrow(a) times arrow(b) perp arrow(a) wide arrow(a) times arrow(b) perp arrow(b)$
     + тройка векторов $arrow(a), arrow(b), arrow(a) times arrow(b)$ --- правая
 
-    #image("assets/22.png", width: 40%)
+    #image("assets/la/22.png", width: 40%)
 ]
 
 == Свойства векторного произведения
@@ -2355,11 +2355,11 @@ $arrow(i), arrow(j), arrow(k)$ --- стандартный базис $V_3$
 
 === Таблица умножения
 
-#image("assets/23.png", width: 40%)
+#image("assets/la/23.png", width: 40%)
 
 $ [arrow(i), arrow(j)] = arrow(k) wide [arrow(i), arrow(k)] = - arrow(j) wide [arrow(j), arrow(k)] = arrow(i) $
 
-#image("assets/24.png", width: 40%)
+#image("assets/la/24.png", width: 40%)
 
 $arrow(a) = a_1 arrow(i) + a_2 arrow(j) + a_3 arrow(k)$
 
@@ -2385,7 +2385,7 @@ $ arrow(a), arrow(b), arrow(c) in V_3 $
 ]
 
 #proof[
-    #image("assets/25.png", width: 40%)
+    #image("assets/la/25.png", width: 40%)
     $abs((arrow(a), arrow(b), arrow(c))) = abs((arrow(a) times arrow(b)) dot arrow(c)) = abs(arrow(a) times arrow(b)) dot abs(arrow(c)) dot abs(cos alpha) = underbrace(abs(arrow(a)) dot abs(arrow(b)) dot sin angle(arrow(a), arrow(b)), S_"осн. пар-да") dot underbrace(abs(cos alpha) dot abs(arrow(c)), abs("Pr"_(arrow(a) times arrow(b)) (arrow(c))) = h_"пар-да") = V_"пар-да"$
 ]
 
@@ -2455,7 +2455,7 @@ $(arrow(a), arrow(b), arrow(c)) = (arrow(a) times arrow(b)) dot arrow(c) = [arro
 #example[
     $ A(1, 1, 2) quad B(3, 2, 1) quad C(2, 4, 3) quad D(4, 3, 5) $
 
-    #image("assets/26.png", width: 40%)
+    #image("assets/la/26.png", width: 40%)
 
     $ arrow(A B) = (2, 1, -1) quad arrow(A C) = (1, 3, 1) quad arrow(A D) = (3, 2, 3) $
 
@@ -2466,7 +2466,7 @@ $(arrow(a), arrow(b), arrow(c)) = (arrow(a) times arrow(b)) dot arrow(c) = [arro
 
 Пусть $M_0 in P quad arrow(n) perp P quad arrow(n)$ --- нормаль
 
-#image("assets/27.png", width: 40%)
+#image("assets/la/27.png", width: 40%)
 
 $ M_0 (x_0, y_0, z_0) quad arrow(n) = (A,B, C) $
 
@@ -2510,7 +2510,7 @@ $arrow(n) = (A, B, C)$
 
   $=> underbrace((A,B,C), arrow(n)) perp underbrace((x-x_0, y-y_0, z-z_0), arrow(M_0 M)) => arrow(n) perp arrow(M_0 M) => M in Pi$
 
-  #image("assets/28.png", width: 40%)
+  #image("assets/la/28.png", width: 40%)
 ]
 
 == Специальные виды уравнений плоскости
@@ -2521,7 +2521,7 @@ $M(x,y,z) in Pi$ --- произвольная точка
 
 $M_i (x_i, y_i, z_i) quad i = 1, 2, 3$
 
-#image("assets/29.png", width: 40%)
+#image("assets/la/29.png", width: 40%)
 
 $M in Pi <=> arrow(M_3 M_1), arrow(M_3 M_2), arrow(M_3 M)$ компланарны $<=> (arrow(M_3 M_1), arrow(M_3 M_2), arrow(M_3 M)) = 0 <=>$
 
@@ -2529,7 +2529,7 @@ $ mat(delim: "|", x-x_3, y-y_3, z-z_3; x_1 - x_3, y_1 - y_3, z_1 - z_3; x_2 - x_
 
 === Уравнение плоскости "в отрезках"
 
-#image("assets/30.png", width: 40%)
+#image("assets/la/30.png", width: 40%)
 
 $M_1 (a; 0; 0) quad M_2 (0; b; 0) quad M_3 (0; 0; c) =>$
 
@@ -2541,7 +2541,7 @@ $ x/a + y/b + z/c = 1 $
 #note[
   Вспомним направляющие косинусы.
 
-  #image("assets/31.png", width: 40%)
+  #image("assets/la/31.png", width: 40%)
 
   $cos^2 alpha + cos^2 beta + cos^2 gamma = 1$
 
@@ -2562,7 +2562,7 @@ $ p = D/sqrt(A^2 + B^2 + C^2) $
 
 === Параметрическое уравнение плоскости
 
-#image("assets/32.png", width: 40%)
+#image("assets/la/32.png", width: 40%)
 
 $Pi: M_0 in Pi$
 
@@ -2580,7 +2580,7 @@ $M_* (x_*, y_*, z_*) quad Pi: A x + B y + C z = D quad$ расстояние о�
 
 $d = d(M_*, Pi)$
 
-#image("assets/33.png", width: 40%)
+#image("assets/la/33.png", width: 40%)
 
 $d = plus.minus "Pr"_arrow(n) arrow(M_0 M_*) = plus.minus frac((arrow(n), arrow(M_0 M_*)), abs(arrow(n))) = plus.minus frac(A (x_* - x_0) + B (y_* - y_0) + C(z_* - z_0), sqrt(A^2 + B^2 + C^2))$
 
@@ -2620,7 +2620,7 @@ $ Pi_1: A_1 x + B_1 y + C_1 z = D_1 wide Pi_2: A_2 x + B_2 y + C_2 z = D_2 $
 
 == Параметрическое уравнение прямой
 
-#image("assets/34.png", width: 40%)
+#image("assets/la/34.png", width: 40%)
 
 $M_0 in L quad arrow(s)(l, m, p) parallel L$
 
@@ -2649,7 +2649,7 @@ $ <=> (x-x_0)/l = (y-y_0)/m = (z-z_0)/p $
 
 == Уравнение прямой через 2 точки
 
-#image("assets/35.png", width: 40%)
+#image("assets/la/35.png", width: 40%)
 
 $M_1, M_2 in L => arrow(s) = arrow(M_1 M_2) = (x_2 - x_1; y_2 - y_1; z_2 - z_1)$
 
@@ -2688,13 +2688,13 @@ $ => arrow(s) = arrow(n_1) times arrow(n_2) = mat(delim: "|", arrow(i), arrow(j)
   $arrow(s) = arrow(n_1) times arrow(n_2) = mat(delim: "|", arrow(i), arrow(j), arrow(k); 1, 2, -3; 2, -1, 1) = arrow(i) dot (-1) - arrow(j) dot 7 - arrow(k) dot 5 = (-1, -7, -5)$
   + $(x-x_0)/l = (y-y_0)/m = (z-z_0)/p quad (x+1)/(-1) = (y-1)/(-7) = z/(-5)$
 
-  #image("assets/36.png", width: 40%)
+  #image("assets/la/36.png", width: 40%)
 ]
 
 == Взаимное расположение прямых в пространстве
 === Прямые скрещиваются
 
-#image("assets/37.png", width: 40%)
+#image("assets/la/37.png", width: 40%)
 
 $ L_1: (x-x_1)/l_1 = (y-y_1)/m_1 = (z-z_1)/p_1 wide L_2: (x-x_2)/l_2 = (y-y_2)/m_2 = (z-z_2)/p_2 $
 
@@ -2708,7 +2708,7 @@ $ L_1: (x-x_1)/l_1 = (y-y_1)/m_1 = (z-z_1)/p_1 wide L_2: (x-x_2)/l_2 = (y-y_2)/m
 
   $<=> arrow(s_1) parallel arrow(s_2)$ и $arrow(M_1 M_2) cancel(parallel) arrow(s_1)$ или $arrow(s_1) times arrow(s_2) = arrow(0)$ и $arrow(M_1 M_2) times arrow(s_1) != arrow(0)$
 
-  #image("assets/38.png", width: 40%)
+  #image("assets/la/38.png", width: 40%)
 
 + $L_1 = L_2 <=> arrow(s_1) parallel arrow(s_2)$ и $arrow(M_1 M_2) parallel arrow(s_1)$
 
@@ -2720,7 +2720,7 @@ $ L_1: (x-x_1)/l_1 = (y-y_1)/m_1 = (z-z_1)/p_1 wide L_2: (x-x_2)/l_2 = (y-y_2)/m
 ]
 
 == Расстояние от точки до прямой в пространстве
-#image("assets/39.png", width: 40%)
+#image("assets/la/39.png", width: 40%)
 
 $M_* (x_*, y_*, z_*)$
 
